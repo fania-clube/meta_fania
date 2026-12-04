@@ -765,7 +765,8 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
       <button class="mbtn" onclick="switchMonth('ago',this)">Ago 2026</button>
       <button class="mbtn" onclick="switchMonth('set',this)">Set 2026</button>
       <button class="mbtn" onclick="switchMonth('out',this)">Out 2026 ✅</button>
-      <button class="mbtn active" onclick="switchMonth('nov',this)">Nov 2026 ⏳</button>
+      <button class="mbtn" onclick="switchMonth('nov',this)">Nov 2026 ✅</button>
+      <button class="mbtn active" onclick="switchMonth('dez',this)">Dez 2026 ⏳</button>
       <button class="mbtn" onclick="switchMonth('aulao',this)">Aulão 2027 ⏳</button>
     </div>
   </div>
@@ -2324,7 +2325,7 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
 </div><!-- /msec-out -->
 
 <!-- ════ NOV 2026 ⏳ ════ -->
-<div class="msec active" id="msec-nov">
+<div class="msec" id="msec-nov">
 
   <nav class="inav">
     <div class="inav-inner">
@@ -2675,6 +2676,143 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
 
 </div><!-- /msec-nov -->
 
+<!-- ════ DEZEMBRO 2026 ════ -->
+<div class="msec active" id="msec-dez">
+  <div class="wrap">
+    <nav class="inav">
+      <div class="inav-inner">
+        <button class="tab-btn active" onclick="switchTab('dez','consultas',this)">Consultas</button>
+        <button class="tab-btn" onclick="switchTab('dez','fania',this)">F&acirc;nia Clube</button>
+        <button class="tab-btn" onclick="switchTab('dez','prev',this)">Previsibilidade</button>
+      </div>
+    </nav>
+
+    <!-- CONSULTAS DEZ -->
+    <div class="panel active" id="dez-panel-consultas">
+      <div style="margin-bottom:18px">
+        <div class="eyebrow">consultas &middot; dezembro 2026 &middot; 04/dez &#x1F504;</div>
+        <div class="hero-row">
+          <div class="big am">9,6%</div>
+          <div class="hero-sub">
+            <div class="hero-label">R$&nbsp;2.522,12 l&iacute;q &middot; meta R$&nbsp;26.200 &middot; D01&ndash;D04</div>
+            <div class="badge badge-warn">&#x1F504; em andamento &middot; R$&nbsp;23.677,88 restam</div>
+          </div>
+        </div>
+        <div class="prog"><div class="pf am-f" style="width:9.6%"></div></div>
+      </div>
+      <div class="g4">
+        <div class="card hl-am"><div class="cl">Bruto total</div><div class="cv c-am">R$&nbsp;2.703,45</div><div class="cs">F&acirc;nia R$&nbsp;2.004,45 + Consultas R$&nbsp;699,00 &middot; D01&ndash;D04</div></div>
+        <div class="card hl-am"><div class="cl">Líquido total</div><div class="cv c-gn">R$&nbsp;2.522,12</div><div class="cs">F&acirc;nia R$&nbsp;1.896,24 + Consultas R$&nbsp;625,88 &middot; 9,6%</div></div>
+        <div class="card"><div class="cl">Faltam</div><div class="cv" style="color:var(--rd)">R$&nbsp;23.677,88</div><div class="cs">~90,4% &middot; em andamento</div></div>
+        <div class="card"><div class="cl">Taxa total</div><div class="cv c-mu">R$&nbsp;181,33</div><div class="cs">Stripe R$&nbsp;108,21 + MP R$&nbsp;73,12 &middot; D01&ndash;D04</div></div>
+      </div>
+      <div class="st">Semana 1 &mdash; D01 a D04 &#x1F504;</div>
+      <div class="wg">
+        <div class="wc live" onclick="tw('dez','c',1)">
+          <div class="wh"><div class="wb" style="background:rgba(251,191,36,.15);color:var(--am)">S1</div><div class="wn">&#x1F504; D01&ndash;D04/dez</div></div>
+          <div class="wbr">R$&nbsp;2.703,45</div><div class="wl">L&iacute;q. R$&nbsp;2.522,12</div>
+          <div class="tags"><span class="tg am">01&ndash;04/dez &#x1F504;</span><span class="tg">Stripe+MP</span></div>
+        </div>
+        <div class="wc empty">
+          <div class="wh"><div class="wb be">S2</div><div class="wn">a partir 05/dez</div></div>
+          <div class="wbr">&mdash;</div><div class="wl">aguardando</div>
+        </div>
+      </div>
+      <div class="wd" id="dez-c1">
+        <div class="wdt">S1 &mdash; D01 a D04/dez &#x1F504; em andamento</div>
+        <div class="dr hi-eur"><span>D02 02/dez &mdash; F&acirc;nia Anual EUR €110 &rarr; R$&nbsp;668,44 &middot; patriciaisabelvalente</span><strong>R$&nbsp;668,44 &rarr; R$&nbsp;634,33 l&iacute;q (Stripe)</strong></div>
+        <div class="dr"><span>D01 01/dez &mdash; F&acirc;nia &middot; 9 trans &middot; Stripe</span><strong>R$&nbsp;330,61 &rarr; R$&nbsp;313,89 l&iacute;q</strong></div>
+        <div class="dr"><span>D02 02/dez &mdash; F&acirc;nia &middot; 9 trans (excl. EUR+Semestral) &middot; Stripe</span><strong>R$&nbsp;283,52 &rarr; R$&nbsp;261,41 l&iacute;q</strong></div>
+        <div class="dr"><span>D02 02/dez &mdash; gracinhaaragao48 &middot; Semestral R$&nbsp;129,90</span><strong>R$&nbsp;129,90 &rarr; R$&nbsp;124,33 l&iacute;q (Stripe)</strong></div>
+        <div class="dr"><span>D03 03/dez &mdash; F&acirc;nia &middot; 6 trans &middot; Stripe</span><strong>R$&nbsp;400,00 &rarr; R$&nbsp;381,68 l&iacute;q</strong></div>
+        <div class="dr"><span>D04 04/dez &mdash; F&acirc;nia &middot; 2 trans &middot; Stripe (parcial)</span><strong>R$&nbsp;191,98 &rarr; R$&nbsp;180,60 l&iacute;q</strong></div>
+        <div class="dr hi"><span>D02 02/dez &mdash; Consulta CC-3&times; &middot; jmastrascusa (MP)</span><strong>R$&nbsp;699,00 &rarr; R$&nbsp;625,88 l&iacute;q</strong></div>
+        <div class="dr"><span>Total S1 &#x1F504; &mdash; 29 trans &middot; D01&ndash;D04/dez &middot; em andamento</span><strong>R$&nbsp;2.703,45 bruto &middot; R$&nbsp;2.522,12 l&iacute;q</strong></div>
+      </div>
+      <div class="note am"><strong>&#x1F504; Dezembro em andamento &mdash; D01&ndash;D04 &middot; R$&nbsp;2.522,12 l&iacute;q (9,6%).</strong> F&acirc;nia Stripe: 28 trans R$&nbsp;1.896,24 l&iacute;q. Destaque D02: Anual EUR €110&rarr;R$&nbsp;668,44 (patriciaisabelvalente). MP Consultas: jmastrascusa R$&nbsp;699,00/R$&nbsp;625,88 l&iacute;q (CC-3&times;). Taxa total: R$&nbsp;181,33.</div>
+      <div class="foot">META dez: R$ 26.200,00 l&iacute;q &middot; R$&nbsp;2.522,12 atingido (9,6%) &middot; R$&nbsp;23.677,88 faltam &middot; 04/dez/2026 &#x1F504;</div>
+    </div><!-- /dez-panel-consultas -->
+
+    <!-- FÂNIA CLUBE DEZ -->
+    <div class="panel" id="dez-panel-fania">
+      <div style="margin-bottom:18px">
+        <div class="eyebrow">fânia clube &middot; stripe &middot; dezembro 2026 &middot; 04/dez &#x1F504;</div>
+        <div class="hero-row">
+          <div class="big sk">28</div>
+          <div class="hero-sub">
+            <div class="hero-label">transações &middot; R$&nbsp;2.004,45 bruto &middot; R$&nbsp;1.896,24 l&iacute;q</div>
+            <div class="badge badge-warn">&#x1F504; em andamento &middot; D01&ndash;D04/dez &middot; Stripe</div>
+          </div>
+        </div>
+        <div class="prog"><div class="pf" style="width:28%;background:linear-gradient(90deg,var(--sk),#7dd3fc)"></div></div>
+      </div>
+      <div class="g4">
+        <div class="card hl-am"><div class="cl">Bruto Stripe</div><div class="cv c-sk">R$&nbsp;2.004,45</div><div class="cs">28 trans &middot; D01&ndash;D04 &middot; BRL+EUR</div></div>
+        <div class="card hl-am"><div class="cl">Líquido Stripe</div><div class="cv c-gn">R$&nbsp;1.896,24</div><div class="cs">Taxa R$&nbsp;108,21 &middot; D01&ndash;D04/dez</div></div>
+        <div class="card"><div class="cl">Destaque D02</div><div class="cv c-sk">€110,00</div><div class="cs">patriciaisabelvalente &middot; Anual EUR &rarr; R$&nbsp;668,44</div></div>
+        <div class="card"><div class="cl">Ticket m&eacute;dio</div><div class="cv c-am">R$&nbsp;71,59</div><div class="cs">R$&nbsp;2.004,45 &divide; 28 trans</div></div>
+      </div>
+      <div class="st">Semana 1 &mdash; D01 a D04 &#x1F504;</div>
+      <div class="wg">
+        <div class="wc live" onclick="tw('dez','f',1)">
+          <div class="wh"><div class="wb" style="background:rgba(56,189,248,.12);color:var(--sk)">S1</div><div class="wn">&#x1F504; D01&ndash;D04/dez</div></div>
+          <div class="wbr">R$&nbsp;2.004,45</div><div class="wl">L&iacute;q. R$&nbsp;1.896,24</div>
+          <div class="tags"><span class="tg" style="background:rgba(56,189,248,.12);color:var(--sk)">01&ndash;04/dez &#x1F504;</span><span class="tg">Stripe</span></div>
+        </div>
+        <div class="wc empty">
+          <div class="wh"><div class="wb be">S2</div><div class="wn">a partir 05/dez</div></div>
+          <div class="wbr">&mdash;</div><div class="wl">aguardando</div>
+        </div>
+      </div>
+      <div class="wd" id="dez-f1">
+        <div class="wdt">S1 F&acirc;nia &mdash; D01 a D04/dez &#x1F504;</div>
+        <div class="dr hi-eur"><span>D02 02/dez &mdash; Anual EUR €110 &middot; patriciaisabelvalente</span><strong>R$&nbsp;668,44 &rarr; R$&nbsp;634,33 l&iacute;q</strong></div>
+        <div class="dr"><span>D02 02/dez &mdash; gracinhaaragao48 &middot; Semestral R$&nbsp;129,90</span><strong>R$&nbsp;129,90 &rarr; R$&nbsp;124,33 l&iacute;q</strong></div>
+        <div class="dr"><span>D01 01/dez &mdash; 9 trans Stripe</span><strong>R$&nbsp;330,61 &rarr; R$&nbsp;313,89 l&iacute;q</strong></div>
+        <div class="dr"><span>D02 02/dez &mdash; 9 trans demais Stripe (excl. EUR+Semestral)</span><strong>R$&nbsp;283,52 &rarr; R$&nbsp;261,41 l&iacute;q</strong></div>
+        <div class="dr"><span>D03 03/dez &mdash; 6 trans Stripe</span><strong>R$&nbsp;400,00 &rarr; R$&nbsp;381,68 l&iacute;q</strong></div>
+        <div class="dr"><span>D04 04/dez &mdash; 2 trans Stripe (parcial)</span><strong>R$&nbsp;191,98 &rarr; R$&nbsp;180,60 l&iacute;q</strong></div>
+        <div class="dr"><span>Total S1 F&acirc;nia &#x1F504; &mdash; 28 trans &middot; D01&ndash;D04/dez</span><strong>R$&nbsp;2.004,45 bruto &middot; R$&nbsp;1.896,24 l&iacute;q</strong></div>
+      </div>
+      <div class="note am"><strong>&#x1F504; F&acirc;nia Stripe &mdash; D01&ndash;D04 &middot; 28 trans &middot; R$&nbsp;1.896,24 l&iacute;q.</strong> Destaque D02: patriciaisabelvalente Anual €110&rarr;R$&nbsp;668,44 (R$&nbsp;634,33 l&iacute;q). gracinhaaragao48 Semestral R$&nbsp;129,90&rarr;R$&nbsp;124,33. Taxa total Stripe: R$&nbsp;108,21.</div>
+      <div class="foot">F&acirc;nia Clube &middot; Stripe &middot; dez/2026 &middot; 28 trans &middot; R$&nbsp;2.004,45 bruto &middot; R$&nbsp;1.896,24 l&iacute;q &middot; 04/dez/2026 &#x1F504;</div>
+    </div><!-- /dez-panel-fania -->
+
+    <!-- PREVISIBILIDADE DEZ -->
+    <div class="panel" id="dez-panel-prev">
+      <div style="margin-bottom:18px">
+        <div class="eyebrow">previsibilidade &middot; dezembro 2026 &middot; 04/dez &#x1F504;</div>
+        <div class="hero-row">
+          <div class="big am">9,6%</div>
+          <div class="hero-sub">
+            <div class="hero-label">R$&nbsp;2.522,12 l&iacute;q &middot; meta R$&nbsp;26.200 &middot; D01&ndash;D04/dez</div>
+            <div class="badge badge-warn">&#x1F504; em andamento &middot; proje&ccedil;&atilde;o parcial</div>
+          </div>
+        </div>
+        <div class="prog"><div class="pf am-f" style="width:9.6%"></div></div>
+      </div>
+      <div class="meta-row partial">
+        <div class="mr-label">Atingido D01&ndash;D04</div>
+        <div class="mr-val">R$&nbsp;2.522,12</div>
+        <div class="mr-pct">9,6%</div>
+      </div>
+      <div class="meta-row gap">
+        <div class="mr-label">Faltam (meta R$&nbsp;26.200)</div>
+        <div class="mr-val">R$&nbsp;23.677,88</div>
+        <div class="mr-pct">90,4%</div>
+      </div>
+      <div class="g2" style="margin-top:14px">
+        <div class="card"><div class="cl">Ritmo atual</div><div class="cv c-am">R$&nbsp;630,53/dia</div><div class="cs">R$&nbsp;2.522,12 &divide; 4 dias &middot; D01&ndash;D04</div></div>
+        <div class="card"><div class="cl">Proje&ccedil;&atilde;o 31 dias</div><div class="cv c-mu">R$&nbsp;19.546,43</div><div class="cs">~74,6% &middot; ritmo atual &middot; em andamento</div></div>
+      </div>
+      <div class="note am"><strong>&#x1F504; Dezembro em andamento &mdash; D01&ndash;D04 &middot; R$&nbsp;2.522,12 (9,6%).</strong> Ritmo R$&nbsp;630,53/dia &rarr; proje&ccedil;&atilde;o 31d: R$&nbsp;19.546,43 (74,6%). Para bater a meta: R$&nbsp;877/dia nos 27 dias restantes (D05&ndash;D31).</div>
+      <div class="foot">Previsibilidade dez/2026 &middot; R$&nbsp;2.522,12 l&iacute;q &middot; 9,6% meta R$&nbsp;26.200 &middot; 04/dez/2026 &#x1F504;</div>
+    </div><!-- /dez-panel-prev -->
+
+  </div><!-- /wrap -->
+
+</div><!-- /msec-dez -->
+
 
 <!-- ════ AULÃO DA VIRADA 2027 ════ -->
 <div class="msec" id="msec-aulao">
@@ -2691,21 +2829,21 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
   <!-- ── AULÃO — VENDAS ── -->
   <div class="panel active" id="aulao-panel-vendas">
     <div style="margin-bottom:18px">
-      <div class="eyebrow">evento &middot; aulão da virada 2027 &middot; novembro 2026</div>
+      <div class="eyebrow">evento &middot; aulão da virada 2027 &middot; nov+dez 2026</div>
       <div class="hero-row">
-        <div class="big teal">29,3%</div>
+        <div class="big am">37,3%</div>
         <div class="hero-sub">
-          <div class="hero-label">R$&nbsp;5.854,64 l&iacute;q &middot; meta R$&nbsp;20.000 &middot; 55 vendas</div>
-          <div class="badge badge-ok">&#x2705; S1+S2+S3+S4 fechadas &middot; 55 vendas &middot; novembro encerrado</div>
+          <div class="hero-label">R$&nbsp;7.467,59 l&iacute;q &middot; meta R$&nbsp;20.000 &middot; 70 vendas</div>
+          <div class="badge badge-warn">&#x1F504; S1+S2+S3+S4&#x2705;+DEZ em andamento &middot; 70 vendas</div>
         </div>
       </div>
-      <div class="prog"><div class="pf teal-f" style="width:29.3%"></div></div>
+      <div class="prog"><div class="pf am-f" style="width:37.3%"></div></div>
     </div>
     <div class="g4">
-      <div class="card hl-teal"><div class="cl">Bruto total</div><div class="cv c-teal">R$&nbsp;6.068,81</div><div class="cs">R$110+R$110,99 &middot; S1&#x2705;+S2&#x2705;+S3&#x2705;+S4&#x2705;</div></div>
-      <div class="card hl-teal"><div class="cl">Líquido total</div><div class="cv c-gn">R$&nbsp;5.854,64</div><div class="cs">Taxa MP: R$&nbsp;214,17 &middot; 29,3% meta</div></div>
-      <div class="card"><div class="cl">Faltaram</div><div class="cv" style="color:var(--rd)">R$&nbsp;14.145,36</div><div class="cs">~128 vendas &middot; nov encerrado</div></div>
-      <div class="card"><div class="cl">Ticket m&eacute;dio l&iacute;q</div><div class="cv c-teal">R$&nbsp;106,45</div><div class="cs">55 vendas &middot; R$110 (Pix+CC) + R$110,99 (CC)</div></div>
+      <div class="card hl-am"><div class="cl">Bruto total</div><div class="cv c-am">R$&nbsp;7.733,66</div><div class="cs">R$110,99 &middot; S1&#x2705;+S2&#x2705;+S3&#x2705;+S4&#x2705;+DEZ&#x1F504;</div></div>
+      <div class="card hl-am"><div class="cl">Líquido total</div><div class="cv c-gn">R$&nbsp;7.467,59</div><div class="cs">Taxa MP: R$&nbsp;266,07 &middot; 37,3% meta</div></div>
+      <div class="card"><div class="cl">Faltam</div><div class="cv" style="color:var(--rd)">R$&nbsp;12.532,41</div><div class="cs">~118 vendas &middot; em andamento</div></div>
+      <div class="card"><div class="cl">Ticket m&eacute;dio l&iacute;q</div><div class="cv c-am">R$&nbsp;106,68</div><div class="cs">70 vendas &middot; R$110,99 (CC+Pix) &middot; nov+dez</div></div>
     </div>
     <div class="st">Por semana &mdash; toque para detalhar</div>
     <div class="wg">
@@ -2772,8 +2910,28 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
       <div class="dr"><span>D30 &mdash; 5 pagamentos &middot; R$110,99&times;5 (Pix&times;2+CC&times;3)</span><strong>R$&nbsp;554,95 &rarr; R$&nbsp;536,19 l&iacute;q</strong></div>
       <div class="dr"><span>Total S4 &#x2705; &mdash; 12 pagamentos &middot; D22&ndash;30/nov FECHADA</span><strong>R$&nbsp;1.331,88 bruto &middot; R$&nbsp;1.287,71 l&iacute;q</strong></div>
     </div>
-    <div class="note gn"><strong>&#x2705; S1 fechada &mdash; 24 vendas &middot; R$&nbsp;2.547,99 l&iacute;q &middot; &#x2705; S2 +11 (R$&nbsp;1.158,49) &middot; &#x2705; S3 +8 (R$&nbsp;860,45) &middot; &#x2705; S4 +12 (R$&nbsp;1.287,71)</strong>Total: 55 vendas &middot; R$&nbsp;5.854,64 l&iacute;q &middot; 29,3% da meta R$&nbsp;20.000. Pico D03 (10 vendas). S4: D22&ndash;24 (6) + D27 (1) + D30 (5). Novembro encerrado.</div>
-    <div class="foot">META aul&atilde;o: R$ 20.000,00 l&iacute;q &middot; 55 vendas (S1&#x2705;+S2&#x2705;+S3&#x2705;+S4&#x2705;) &middot; 29,3% &middot; 30/nov/2026</div>
+    <div class="st">DEZ 2026 &mdash; toque para detalhar</div>
+    <div class="wg">
+      <div class="wc live" onclick="tw('aulao','v',5)">
+        <div class="wh"><div class="wb" style="background:rgba(251,191,36,.15);color:var(--am)">DEZ</div><div class="wn">&#x1F504; 15 vendas &middot; D01&ndash;D04</div></div>
+        <div class="wbr">R$&nbsp;1.664,85</div><div class="wl">L&iacute;q. R$&nbsp;1.612,95</div>
+        <div class="tags"><span class="tg am">01&ndash;04/dez &#x1F504;</span><span class="tg">MP</span></div>
+      </div>
+      <div class="wc empty">
+        <div class="wh"><div class="wb be">DEZ+</div><div class="wn">a partir 05/dez</div></div>
+        <div class="wbr">&mdash;</div><div class="wl">aguardando</div>
+      </div>
+    </div>
+    <div class="wd" id="aulao-v5" style="border-color:rgba(251,191,36,.35)">
+      <div class="wdt" style="color:var(--am)">DEZ &mdash; D01 a D04/dez &#x1F504; em andamento &middot; 15 vendas</div>
+      <div class="dr"><span>D01 01/dez &mdash; 6 vendas &middot; R$&nbsp;110,99&times;6</span><strong>R$&nbsp;665,94 &rarr; R$&nbsp;646,08 l&iacute;q</strong></div>
+      <div class="dr"><span>D02 02/dez &mdash; 4 vendas &middot; R$&nbsp;110,99&times;4</span><strong>R$&nbsp;443,96 &rarr; R$&nbsp;426,27 l&iacute;q</strong></div>
+      <div class="dr"><span>D03 03/dez &mdash; 4 vendas &middot; R$&nbsp;110,99&times;4</span><strong>R$&nbsp;443,96 &rarr; R$&nbsp;430,71 l&iacute;q</strong></div>
+      <div class="dr"><span>D04 04/dez &mdash; 1 venda &middot; R$&nbsp;110,99&times;1</span><strong>R$&nbsp;110,99 &rarr; R$&nbsp;109,89 l&iacute;q</strong></div>
+      <div class="dr"><span>Total DEZ &#x1F504; &mdash; 15 vendas &middot; D01&ndash;D04/dez</span><strong>R$&nbsp;1.664,85 bruto &middot; R$&nbsp;1.612,95 l&iacute;q</strong></div>
+    </div>
+    <div class="note am"><strong>&#x1F504; Em andamento &mdash; Nov: 55v R$&nbsp;5.854,64 + Dez D01&ndash;D04: 15v R$&nbsp;1.612,95</strong>Total: 70 vendas &middot; R$&nbsp;7.467,59 l&iacute;q &middot; 37,3% da meta R$&nbsp;20.000. Nov pico D03 (10). Dez: D01 (6) + D02 (4) + D03 (4) + D04 (1).</div>
+    <div class="foot">META aul&atilde;o: R$ 20.000,00 l&iacute;q &middot; 70 vendas (S1&#x2705;+S2&#x2705;+S3&#x2705;+S4&#x2705;+DEZ&#x1F504;) &middot; 37,3% &middot; 04/dez/2026</div>
   </div><!-- /aulao-panel-vendas -->
 
   <!-- ── AULÃO — RITMO DIÁRIO ── -->
@@ -2781,10 +2939,10 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
     <div style="margin-bottom:18px">
       <div class="eyebrow">ritmo diário &middot; aulão da virada 2027 &middot; R$110/venda</div>
       <div class="hero-row">
-        <div class="big teal">55</div>
+        <div class="big am">70</div>
         <div class="hero-sub">
-          <div class="hero-label">vendas totais &middot; D02&ndash;D30 &middot; 1,8/dia &middot; pico D03 (10)</div>
-          <div class="badge badge-ok">&#x2705; novembro encerrado &middot; R$&nbsp;6.068,81 bruto &middot; R$&nbsp;5.854,64 l&iacute;q</div>
+          <div class="hero-label">vendas totais &middot; D02/nov&ndash;D04/dez &middot; 2,1/dia &middot; pico D03 (10)</div>
+          <div class="badge badge-warn">&#x1F504; em andamento &middot; R$&nbsp;7.733,66 bruto &middot; R$&nbsp;7.467,59 l&iacute;q</div>
         </div>
       </div>
     </div>
@@ -2815,18 +2973,23 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
       <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--mu)">D28 28/nov</span><span class="bcv" style="color:var(--mu)">0 vendas</span></div><div class="bct"><div class="bcf" style="width:0%"></div></div></div>
       <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--mu)">D29 29/nov</span><span class="bcv" style="color:var(--mu)">0 vendas</span></div><div class="bct"><div class="bcf" style="width:0%"></div></div></div>
       <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--gn)">D30 30/nov &#x2705;</span><span class="bcv" style="color:var(--gn)">5 vendas &middot; R$&nbsp;554,95 bruto (Pix&times;2+CC&times;3)</span></div><div class="bct"><div class="bcf" style="width:50%;background:linear-gradient(90deg,#4ade80,#22c55e)"></div></div></div>
+      <div class="bcr" style="border-top:1px solid var(--bd);margin-top:4px"><div class="bcl"><span class="bcn" style="color:var(--mu);font-size:8px;letter-spacing:.1em">── DEZ 2026 ──</span><span class="bcv" style="color:var(--mu)">D01&ndash;D04 &middot; 15 vendas</span></div><div class="bct"></div></div>
+      <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--am)">D01 01/dez &#x1F504;</span><span class="bcv" style="color:var(--am)">6 vendas &middot; R$&nbsp;665,94 bruto</span></div><div class="bct"><div class="bcf" style="width:60%;background:linear-gradient(90deg,var(--am),#fde68a)"></div></div></div>
+      <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--am)">D02 02/dez &#x1F504;</span><span class="bcv" style="color:var(--am)">4 vendas &middot; R$&nbsp;443,96 bruto</span></div><div class="bct"><div class="bcf" style="width:40%;background:linear-gradient(90deg,var(--am),#fde68a)"></div></div></div>
+      <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--am)">D03 03/dez &#x1F504;</span><span class="bcv" style="color:var(--am)">4 vendas &middot; R$&nbsp;443,96 bruto</span></div><div class="bct"><div class="bcf" style="width:40%;background:linear-gradient(90deg,var(--am),#fde68a)"></div></div></div>
+      <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--am)">D04 04/dez &#x1F504;</span><span class="bcv" style="color:var(--am)">1 venda &middot; R$&nbsp;110,99 bruto</span></div><div class="bct"><div class="bcf" style="width:10%;background:linear-gradient(90deg,var(--am),#fde68a)"></div></div></div>
     </div>
     <div class="g2" style="margin-top:18px">
-      <div class="card hl-teal"><div class="cl">Ritmo final</div><div class="cv c-teal">1,8 / dia</div><div class="cs">55 vendas em 30 dias &middot; S4 &#x2705;</div></div>
-      <div class="card hl-gn"><div class="cl">Resultado</div><div class="cv c-gn">29,3%</div><div class="cs">R$&nbsp;5.854,64 l&iacute;q &middot; novembro encerrado</div></div>
+      <div class="card hl-teal"><div class="cl">Ritmo atual</div><div class="cv c-teal">2,1 / dia</div><div class="cs">70 vendas nov+dez (D01&ndash;D04) &middot; DEZ &#x1F504;</div></div>
+      <div class="card hl-am"><div class="cl">Em andamento</div><div class="cv c-am">37,3%</div><div class="cs">R$&nbsp;7.467,59 l&iacute;q &middot; 70 vendas total</div></div>
     </div>
-    <div class="st">Resultado final</div>
+    <div class="st">Campanha em andamento</div>
     <div class="bc">
-      <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--gn)">Atingido &#x2705;</span><span class="bcv" style="color:var(--gn)">R$&nbsp;5.854,64 l&iacute;q &middot; 55 vendas &middot; 29,3% meta</span></div><div class="bct"><div class="bcf" style="width:29.3%;background:linear-gradient(90deg,#4ade80,#22c55e)"></div></div></div>
-      <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--mu)">Faltaram</span><span class="bcv" style="color:var(--mu)">R$&nbsp;14.145,36 l&iacute;q &middot; ~128 vendas &middot; 70,7%</span></div><div class="bct"><div class="bcf" style="width:70.7%;background:rgba(45,212,191,.12)"></div></div></div>
+      <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--am)">Atingido &#x1F504;</span><span class="bcv" style="color:var(--am)">R$&nbsp;7.467,59 l&iacute;q &middot; 70 vendas &middot; 37,3% meta</span></div><div class="bct"><div class="bcf" style="width:37.3%;background:linear-gradient(90deg,var(--am),#fde68a)"></div></div></div>
+      <div class="bcr"><div class="bcl"><span class="bcn" style="color:var(--mu)">Faltam</span><span class="bcv" style="color:var(--mu)">R$&nbsp;12.532,41 l&iacute;q &middot; ~118 vendas &middot; 62,7%</span></div><div class="bct"><div class="bcf" style="width:62.7%;background:rgba(45,212,191,.12)"></div></div></div>
     </div>
-    <div class="note gn"><strong>&#x2705; Novembro encerrado &mdash; 55 vendas totais (@ R$106,45 m&eacute;d).</strong> Pico de lan&ccedil;amento D03 (10). S3 D15&ndash;21 (8 vendas). S4: D22&ndash;24 (6) + D27 (1 Pix) + D30 (5). Total: R$&nbsp;6.068,81 bruto &middot; R$&nbsp;5.854,64 l&iacute;q &middot; 29,3% da meta R$20k.</div>
-    <div class="foot">Aul&atilde;o da Virada 2027 &middot; R$110+R$110,99/venda &middot; meta R$20.000 l&iacute;q &middot; 55 vendas (S1&#x2705;+S2&#x2705;+S3&#x2705;+S4&#x2705;) &middot; 30/nov/2026</div>
+    <div class="note am"><strong>&#x1F504; Campanha em andamento &mdash; 70 vendas total (nov+dez D01&ndash;D04 @ R$&nbsp;106,68 m&eacute;d).</strong> Nov: 55v pico D03 (10). Dez D01&ndash;D04: 15v &mdash; D01 (6) + D02 (4) + D03 (4) + D04 (1). Total: R$&nbsp;7.733,66 bruto &middot; R$&nbsp;7.467,59 l&iacute;q &middot; 37,3% da meta R$&nbsp;20k.</div>
+    <div class="foot">Aul&atilde;o da Virada 2027 &middot; R$110+R$110,99/venda &middot; meta R$20.000 l&iacute;q &middot; 70 vendas (S1&#x2705;+S2&#x2705;+S3&#x2705;+S4&#x2705;+DEZ&#x1F504;) &middot; 04/dez/2026</div>
   </div><!-- /aulao-panel-ritmo -->
 
   </div><!-- /wrap -->
@@ -2899,7 +3062,7 @@ function activateFirst(sec) {
 
 /* ao carregar, ativa outubro (padrão) */
 window.addEventListener('DOMContentLoaded', function() {
-  var sec = document.getElementById('msec-nov');
+  var sec = document.getElementById('msec-dez');
   if (sec) activateFirst(sec);
 });
 </script>
