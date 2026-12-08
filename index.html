@@ -2756,12 +2756,12 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
         <div class="prog"><div class="pf" style="width:54%;background:linear-gradient(90deg,var(--sk),#7dd3fc)"></div></div>
       </div>
       <div class="g4">
-        <div class="card hl-am"><div class="cl">Bruto Stripe</div><div class="cv c-sk">R$&nbsp;4.068,43</div><div class="cs">54 trans &middot; D01&ndash;D08 &middot; BRL+EUR</div></div>
-        <div class="card hl-am"><div class="cl">Líquido Stripe</div><div class="cv c-gn">R$&nbsp;3.866,08</div><div class="cs">Taxa R$&nbsp;202,35 &middot; D01&ndash;D08/dez</div></div>
+        <div class="card hl-sk"><div class="cl">Bruto Stripe</div><div class="cv c-sk">R$&nbsp;4.068,43</div><div class="cs">54 trans &middot; D01&ndash;D08 &middot; BRL+EUR</div></div>
+        <div class="card hl-sk"><div class="cl">Líquido Stripe</div><div class="cv c-gn">R$&nbsp;3.866,08</div><div class="cs">Taxa R$&nbsp;202,35 &middot; D01&ndash;D08/dez</div></div>
         <div class="card"><div class="cl">Destaque D02</div><div class="cv c-sk">€110,00</div><div class="cs">patriciaisabelvalente &middot; Anual EUR &rarr; R$&nbsp;668,44</div></div>
-        <div class="card"><div class="cl">Ticket m&eacute;dio</div><div class="cv c-am">R$&nbsp;75,34</div><div class="cs">R$&nbsp;4.068,43 &divide; 54 trans</div></div>
+        <div class="card"><div class="cl">Ticket m&eacute;dio</div><div class="cv c-mu">R$&nbsp;75,34</div><div class="cs">R$&nbsp;4.068,43 &divide; 54 trans</div></div>
       </div>
-      <div class="st">Semana 1 &mdash; D01 a D04 &#x1F504;</div>
+      <div class="st">Por semana &mdash; toque para detalhar</div>
       <div class="wg">
         <div class="wc live" onclick="tw('dez','f',1)">
           <div class="wh"><div class="wb" style="background:rgba(56,189,248,.12);color:var(--sk)">S1</div><div class="wn">&#x1F504; D01&ndash;D08/dez</div></div>
@@ -2794,31 +2794,50 @@ body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--tx);min-h
     <!-- PREVISIBILIDADE DEZ -->
     <div class="panel" id="dez-panel-prev">
       <div style="margin-bottom:18px">
-        <div class="eyebrow">previsibilidade &middot; dezembro 2026 &middot; 08/dez &#x1F504;</div>
+        <div class="eyebrow">previsibilidade de receita &middot; consultas + f&acirc;nia &middot; dezembro 2026</div>
         <div class="hero-row">
           <div class="big am">45,0%</div>
           <div class="hero-sub">
-            <div class="hero-label">R$&nbsp;11.784,78 l&iacute;q &middot; meta R$&nbsp;26.200 &middot; D01&ndash;D08/dez</div>
-            <div class="badge badge-warn">&#x1F504; em andamento &middot; proje&ccedil;&atilde;o parcial</div>
+            <div class="hero-label">caixa total &middot; consultas + f&acirc;nia &middot; D01&ndash;D08/dez &#x1F504;</div>
+            <div class="badge badge-warn">&#x1F504; R$&nbsp;11.784,78 no caixa &middot; dezembro em andamento &middot; 45,0%</div>
           </div>
         </div>
         <div class="prog"><div class="pf am-f" style="width:45%"></div></div>
       </div>
-      <div class="meta-row partial">
-        <div class="mr-label">Atingido D01&ndash;D08</div>
-        <div class="mr-val">R$&nbsp;11.784,78</div>
-        <div class="mr-pct">45,0%</div>
+      <div class="g2">
+        <div class="card hl-am"><div class="cl">Total no caixa</div><div class="cv c-am">R$&nbsp;11.784,78</div><div class="cs">45,0% da meta R$&nbsp;26.200 &middot; em andamento</div></div>
+        <div class="card hl-gn"><div class="cl">Proje&ccedil;&atilde;o 31 dias</div><div class="cv c-gn">R$&nbsp;45.666,10</div><div class="cs">~174% &middot; ritmo R$&nbsp;1.473,10/dia &middot; D01&ndash;D08</div></div>
       </div>
-      <div class="meta-row gap">
-        <div class="mr-label">Faltam (meta R$&nbsp;26.200)</div>
-        <div class="mr-val">R$&nbsp;14.415,22</div>
-        <div class="mr-pct">55,0%</div>
+      <div class="st">Composi&ccedil;&atilde;o do caixa</div>
+      <div class="meta-stack">
+        <div class="meta-row partial">
+          <div class="mr-top"><div class="mr-label" style="color:var(--am)">&#x1F504; Consultas l&iacute;q. (D01&ndash;D08 &middot; em andamento)</div><div class="mr-val" style="color:var(--am)">R$&nbsp;7.918,70</div></div>
+          <div class="mr-bar"><div class="mr-fill" style="width:30.2%;background:var(--gold)"></div></div>
+          <div class="mr-sub">MP: 13 entradas &middot; D02 (1) + D04 (5) + D05 (1) + D06 (1) + D07 (3) + D08 (2) &middot; 30,2% meta</div>
+        </div>
+        <div class="meta-row partial">
+          <div class="mr-top"><div class="mr-label" style="color:var(--sk)">&#x1F504; F&acirc;nia Stripe l&iacute;q. (D01&ndash;D08 &middot; em andamento)</div><div class="mr-val" style="color:var(--sk)">R$&nbsp;3.866,08</div></div>
+          <div class="mr-bar"><div class="mr-fill" style="width:14.8%;background:var(--sk)"></div></div>
+          <div class="mr-sub">54 trans &middot; R$&nbsp;4.068,43 bruto &middot; taxa R$&nbsp;202,35 &middot; destaque D02 Anual EUR €110 &middot; 14,8% meta</div>
+        </div>
+        <div class="meta-row gap">
+          <div class="mr-top"><div class="mr-label" style="color:var(--rd)">Faltam (meta R$&nbsp;26.200)</div><div class="mr-val" style="color:var(--rd)">R$&nbsp;14.415,22</div></div>
+          <div class="mr-bar"><div class="mr-fill" style="width:55%;background:var(--rd);opacity:.45"></div></div>
+          <div class="mr-sub">55,0% &middot; D09&ndash;D31 restam &middot; ~R$&nbsp;626,75/dia necess&aacute;rios</div>
+        </div>
       </div>
-      <div class="g2" style="margin-top:14px">
-        <div class="card"><div class="cl">Ritmo atual</div><div class="cv c-am">R$&nbsp;1.473,10/dia</div><div class="cs">R$&nbsp;11.784,78 &divide; 8 dias &middot; D01&ndash;D08</div></div>
-        <div class="card"><div class="cl">Proje&ccedil;&atilde;o 31 dias</div><div class="cv c-gn">R$&nbsp;45.666,10</div><div class="cs">~174% &middot; ritmo atual &middot; em andamento</div></div>
+      <div class="st">Ritmo semanal</div>
+      <div style="margin-bottom:14px">
+        <div class="pw live">
+          <div class="pw-left"><div class="pw-badge" style="background:rgba(251,191,36,.15);color:var(--am)">S1</div><div><div class="pw-info" style="color:var(--am)">D01&ndash;D08/dez &#x1F504; em andamento</div><div class="pw-sub">13 MP consultas + 54 Stripe F&acirc;nia</div></div></div>
+          <div><div class="pw-val" style="color:var(--am)">R$&nbsp;11.784,78</div><div class="pw-liq">l&iacute;q. S1 &#x1F504;</div></div>
+        </div>
+        <div class="pw upcoming" style="margin-top:6px">
+          <div class="pw-left"><div class="pw-badge" style="background:rgba(45,212,191,.08);color:var(--teal)">S2</div><div><div class="pw-info" style="color:var(--mu)">D09&ndash;D15/dez &middot; aguardando</div><div class="pw-sub">a partir 09/dez</div></div></div>
+          <div><div class="pw-val" style="color:var(--mu)">&mdash;</div><div class="pw-liq">aguardando</div></div>
+        </div>
       </div>
-      <div class="note am"><strong>&#x1F504; Dezembro em andamento &mdash; D01&ndash;D08 &middot; R$&nbsp;11.784,78 (45,0%).</strong> Ritmo R$&nbsp;1.473,10/dia &rarr; proje&ccedil;&atilde;o 31d: R$&nbsp;45.666,10 (174%). Para bater a meta: R$&nbsp;626,75/dia nos 23 dias restantes (D09&ndash;D31).</div>
+      <div class="note am"><strong>&#x1F504; Dezembro em andamento &mdash; D01&ndash;D08 &middot; R$&nbsp;11.784,78 (45,0%).</strong> Ritmo R$&nbsp;1.473,10/dia &rarr; proje&ccedil;&atilde;o 31d: R$&nbsp;45.666,10 (174%). Consultas: R$&nbsp;7.918,70 (30,2% meta). F&acirc;nia Stripe: R$&nbsp;3.866,08 (14,8% meta). Para bater a meta: R$&nbsp;626,75/dia nos 23 dias restantes (D09&ndash;D31).</div>
       <div class="foot">Previsibilidade dez/2026 &middot; R$&nbsp;11.784,78 l&iacute;q &middot; 45,0% meta R$&nbsp;26.200 &middot; 08/dez/2026 &#x1F504;</div>
     </div><!-- /dez-panel-prev -->
 
